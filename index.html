@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Shopping Cart</title>
+</head>
+<body>
+    <div class="main-container">
+        <h2>Shopping Cart <i class="fa-solid fa-cart-shopping"></i></h2>
+        <p class="note1">Add and Manage your Cart.</p>
+        <hr style="width: 20%; color: gray; margin-bottom: 30px;">
+
+        <!-- input area section -->
+    <div class="input-area">
+       <input type="text" id="additem" placeholder="Enter your Product (milk,juice..etc)">
+
+       <button type="button" onclick="addproduct()"> Add<i class="fa-solid fa-bag-shopping"></i></button>
+    </div>
+
+    <!-- cart area section -->
+   <div class="cart-section">
+    <h3> <i class="fa-solid fa-basket-shopping"></i> Cart Items</h3>
+    <span>Total Items: <span id="totalItems">0</span></span>
+   </div>
+
+   <!-- items section -->
+    <div class="product-list">
+
+    <p id="emptyMessage">🛒 Your Cart is Empty</p>
+
+    <ul id="cartList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
